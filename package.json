@@ -38,12 +38,12 @@
   "devDependencies": {
     "@biomejs/biome": "2.5.6",
     "@mh4gf/configs": "0.5.0",
-    "@types/node": "24.13.3",
+    "@types/node": "26.6.12",
     "@vercel/ncc": "0.44.1",
     "dependency-cruiser": "17.4.3",
-    "knip": "5.88.1",
-    "typescript": "5.9.3",
-    "vitest": "4.1.11"
+    "knip": "6.59.0",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@10.34.5"
+  "packageManager": "pnpm@12.31.0"
 }
